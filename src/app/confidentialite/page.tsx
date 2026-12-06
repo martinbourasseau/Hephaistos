@@ -15,7 +15,6 @@ export default function Confidentialite() {
   return (
     <div className="page">
       <article className="legal wrap">
-        <p className="eyebrow">Informations légales</p>
         <h1 className="display">Politique de confidentialité</h1>
         <p className="lead">
           Ce site ne collecte des données personnelles que lorsque vous remplissez le formulaire de présentation de projet. Cette page explique
@@ -43,16 +42,16 @@ export default function Confidentialite() {
         <h2>Destinataires et sous-traitants</h2>
         <ul>
           <li>
-            <strong>Vercel Inc.</strong> — hébergement du site et exécution du serveur qui reçoit le formulaire.
+            <strong>Vercel Inc.</strong> : hébergement du site et exécution du serveur qui reçoit le formulaire.
           </li>
           <li>
-            <strong>Resend</strong> — service d&apos;envoi qui achemine votre demande par e-mail jusqu&apos;à la boîte de réception du groupe.
+            <strong>Resend</strong> : service d&apos;envoi qui achemine votre demande par e-mail jusqu&apos;à la boîte de réception du groupe.
           </li>
           <li>
-            <strong>Google (Gmail)</strong> — messagerie sur laquelle la demande est reçue et conservée.
+            <strong>Google (Gmail)</strong> : messagerie sur laquelle la demande est reçue et conservée.
           </li>
           <li>
-            <strong>Upstash</strong> — le cas échéant, stockage temporaire des empreintes anti-abus décrites ci-dessus.
+            <strong>Upstash</strong> : le cas échéant, stockage temporaire des empreintes anti-abus décrites ci-dessus.
           </li>
         </ul>
         <p>

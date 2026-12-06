@@ -27,7 +27,7 @@ export function Footer() {
               {sections.map((s) => (
                 <li key={s.id}>
                   <a href={`/#${s.id}`}>
-                    {s.num} · {s.title}
+                    {s.title}
                   </a>
                 </li>
               ))}
@@ -41,7 +41,7 @@ export function Footer() {
                 .map((e) => (
                   <li key={e.name}>
                     <a href={e.url} target="_blank" rel="noopener">
-                      {e.name} — {e.role.split(" et ")[0]}
+                      {e.name}
                     </a>
                   </li>
                 ))}
@@ -63,7 +63,7 @@ export function Footer() {
           </nav>
         </div>
         <div className="footer-base">
-          <span>© {new Date().getFullYear()} Héphaïstos · {site.group}</span>
+          <span>© {new Date().getFullYear()} Héphaïstos, un pôle du {site.group}</span>
           <span>Forgé à Nantes</span>
         </div>
       </div>

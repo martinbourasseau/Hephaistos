@@ -25,7 +25,6 @@ export default function MentionsLegales() {
   return (
     <div className="page">
       <article className="legal wrap">
-        <p className="eyebrow">Informations légales</p>
         <h1 className="display">Mentions légales</h1>
         <dl style={{ margin: 0 }}>
           {fields.map((f) => (

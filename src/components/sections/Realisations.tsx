@@ -67,7 +67,7 @@ export function RealisationsTabs() {
           >
             {p.pending || !p.shots ? (
               <div className="pending">
-                <span className="mono">Visuels à compléter</span>
+                <span className="pending-title">Visuels à compléter</span>
                 <p className="muted" style={{ margin: 0, maxWidth: 420, fontSize: 15 }}>
                   Les vidéos réalisées pour Sweetick seront présentées ici dès que les fichiers seront disponibles.
                 </p>
@@ -75,12 +75,6 @@ export function RealisationsTabs() {
             ) : (
               <div className="devices">
                 <div className="device device-desk">
-                  <div className="chrome" aria-hidden="true">
-                    <i />
-                    <i />
-                    <i />
-                    <span>{p.url?.replace("https://", "")}</span>
-                  </div>
                   <div className="screen">
                     <Image src={p.shots.desktop} alt={`Page d’accueil du site ${p.title} sur ordinateur`} width={1600} height={1000} sizes="(max-width: 980px) 92vw, 760px" priority={i === 0} />
                   </div>
@@ -97,7 +91,7 @@ export function RealisationsTabs() {
               <h3 className="display work-title">{p.title}</h3>
               {p.url ? (
                 <a className="link-edito" href={p.url} target="_blank" rel="noopener">
-                  Voir le site <span aria-hidden="true">↗</span>
+                  Voir le site
                   <span className="sr-only"> (nouvel onglet)</span>
                 </a>
               ) : null}

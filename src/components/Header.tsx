@@ -47,7 +47,7 @@ export function Header() {
     <>
       <header className={`header${scrolled ? " is-scrolled" : ""}`}>
         <div className="wrap header-in">
-          <Link className="brand" href="/#forge" aria-label="Héphaïstos — retour à la forge">
+          <Link className="brand" href="/#forge" aria-label="Héphaïstos, retour à la forge">
             <Mark />
             <span className="brand-name">HÉPHAÏSTOS</span>
           </Link>
@@ -72,9 +72,10 @@ export function Header() {
               aria-controls="sommaire-plein-ecran"
               onClick={() => setOpen(true)}
             >
-              <span className="cur">{cur ? cur.num : "I"}</span>
-              <span aria-hidden="true">/ VII</span>
-              <span className="sr-only">Ouvrir le sommaire</span>
+              <span className="cur" aria-hidden="true">
+                {cur ? cur.num : "I"}
+              </span>
+              Sommaire
             </button>
           </nav>
         </div>
@@ -90,7 +91,7 @@ export function Header() {
         inert={!open}
       >
         <div className="wrap toc-overlay-head">
-          <span className="plate-title">SOMMAIRE</span>
+          <span className="plate-title">Sommaire</span>
           <button ref={closeRef} type="button" className="icon-btn" onClick={close} aria-label="Fermer le sommaire">
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden="true">
               <path d="M3 3l10 10M13 3L3 13" />
@@ -100,7 +101,7 @@ export function Header() {
         <div className="wrap toc-overlay-body">
           <Plate id="toc-menu" onNavigate={() => setOpen(false)} />
           <Link className="btn btn-primary" href="/#contact" onClick={() => setOpen(false)} style={{ alignSelf: "center" }}>
-            Présenter mon projet <span className="arrow" aria-hidden="true">→</span>
+            Présenter mon projet
           </Link>
         </div>
       </div>

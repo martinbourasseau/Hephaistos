@@ -78,14 +78,12 @@ export function ContactForm() {
   if (status.kind === "ok") {
     return (
       <div className="form-done" ref={doneRef} tabIndex={-1} role="status">
-        <span className="mono" style={{ color: "var(--bronze-clair)" }}>
-          Demande transmise
-        </span>
+        <span className="mono">Demande transmise</span>
         <p className="display" style={{ fontSize: 32 }}>
           Merci, votre projet est entre de bonnes mains.
         </p>
         <p className="lead">Nous lisons votre demande et revenons vers vous à l’adresse indiquée pour un premier échange.</p>
-        {status.ref ? <p className="mono muted">Référence · {status.ref}</p> : null}
+        {status.ref ? <p className="mono">Référence de votre demande : {status.ref}</p> : null}
       </div>
     );
   }
@@ -198,7 +196,7 @@ export function ContactForm() {
           Vos informations servent uniquement à répondre à votre demande. <Link href="/confidentialite">Politique de confidentialité</Link>.
         </p>
         <button type="submit" className="btn btn-primary" disabled={status.kind === "sending"} aria-busy={status.kind === "sending"}>
-          {status.kind === "sending" ? "Envoi en cours…" : "Envoyer ma demande"} <span className="arrow" aria-hidden="true">→</span>
+          {status.kind === "sending" ? "Envoi en cours…" : "Envoyer ma demande"}
         </button>
       </div>
     </form>

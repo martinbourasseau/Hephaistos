@@ -150,24 +150,32 @@ export function AtelierDemo() {
     fn();
   };
 
+  // la lecture automatique s'arrête dès que le visiteur survole ou parcourt la démonstration
+  const hold = () => {
+    if (auto) {
+      touched.current = true;
+      setAuto(false);
+    }
+  };
+
   const cur = STEPS[step];
 
   return (
-    <div className="demo" ref={rootRef}>
+    <div className="demo" ref={rootRef} onPointerEnter={hold} onFocus={hold}>
       <div className="demo-bar">
         <div className="demo-id">
           <i aria-hidden="true" />
-          <span>ATELIER · WORKFLOW COMMERCIAL</span>
+          <span>Workflow commercial</span>
         </div>
-        <span className="mono muted" style={{ fontSize: 11 }} aria-live="off">
-          Simulation locale · étape {step + 1} / {STEPS.length}
+        <span className="mono" aria-live="off">
+          Étape {step + 1} sur {STEPS.length}
         </span>
         <div className="demo-ctrl">
           <button type="button" onClick={manual(() => go(step - 1))} disabled={step === 0}>
-            ← Précédent
+            Précédent
           </button>
           <button type="button" className="go" onClick={manual(() => go(step + 1))} disabled={step === STEPS.length - 1}>
-            Étape suivante →
+            Étape suivante
           </button>
           <button
             type="button"
@@ -216,7 +224,7 @@ export function AtelierDemo() {
                 </span>
                 <span className="node-txt">
                   <span className="node-title">{s.title}</span>
-                  <span className="node-state">{state === "done" ? "TERMINÉ" : state === "on" ? "EN COURS" : "À VENIR"}</span>
+                  <span className="node-state">{state === "done" ? "Terminé" : state === "on" ? "En cours" : "À venir"}</span>
                 </span>
               </button>
             </li>
@@ -226,7 +234,7 @@ export function AtelierDemo() {
 
       <div className="panels" aria-live="polite">
         <div className="panel">
-          <span className="panel-k">→ Données reçues</span>
+          <span className="panel-k">Données reçues</span>
           <div className="panel-swap" key={`in-${step}`}>
             {cur.input.map((d) => (
               <div className="kv" key={d.k}>
@@ -244,7 +252,7 @@ export function AtelierDemo() {
           </div>
         </div>
         <div className="panel">
-          <span className="panel-k">Données transmises →</span>
+          <span className="panel-k">Données transmises</span>
           <div className="panel-swap" key={`out-${step}`}>
             {cur.output.map((d) => (
               <div className="kv" key={d.k}>

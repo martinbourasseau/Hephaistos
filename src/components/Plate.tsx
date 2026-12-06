@@ -23,10 +23,7 @@ export function Plate({ id, onNavigate, fallback = "forge" }: { id?: string; onN
       <Corner className="br" />
       <div className="plate-head">
         <p className="plate-title" id={id ? `${id}-t` : undefined}>
-          SOMMAIRE DE L&apos;ATELIER
-        </p>
-        <p className="mono muted" style={{ margin: 0, fontSize: 11 }}>
-          Sept salles · une seule forge
+          Sommaire de l&apos;atelier
         </p>
       </div>
       <ol className="plate-list">

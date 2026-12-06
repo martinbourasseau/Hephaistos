@@ -8,17 +8,15 @@ export function Atelier() {
         <SalleHead
           id="atelier-t"
           num="III"
-          label="L’Atelier"
-          title={<>Une demande entrante, suivie de bout en bout — sans ressaisie.</>}
+          title={<>Une demande entrante, suivie de bout en bout, sans ressaisie.</>}
           intro={
             <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
               <p style={{ margin: 0 }}>
-                Suivez le parcours d&apos;une demande commerciale : à chaque étape, voyez ce qui arrive, ce que le système fait et ce qu&apos;il transmet à
-                l&apos;étape suivante.
+                À chaque étape, voyez ce que le système reçoit, ce qu&apos;il fait et ce qu&apos;il transmet.
               </p>
               <p className="illustrative">
-                <strong>DÉMONSTRATION ILLUSTRATIVE</strong>
-                <span>Données fictives · aucun e-mail envoyé · aucun compte connecté · aucune API appelée.</span>
+                <strong>Démonstration illustrative</strong>
+                <span>Les données sont fictives : aucun e-mail n&apos;est envoyé, aucun compte n&apos;est connecté, aucune API n&apos;est appelée.</span>
               </p>
             </div>
           }
@@ -28,11 +26,10 @@ export function Atelier() {
         </div>
         <div className="demo-foot" data-reveal>
           <p style={{ margin: 0, maxWidth: 720 }}>
-            Dans un projet réel, chaque étape se branche sur les outils que votre entreprise utilise déjà : messagerie, CRM, tableur, logiciel de
-            facturation.
+            Dans un projet réel, chaque étape se branche sur vos outils.
           </p>
           <a className="link-edito" href="#contact">
-            Présenter mon projet <span aria-hidden="true">→</span>
+            Présenter mon projet
           </a>
         </div>
       </div>

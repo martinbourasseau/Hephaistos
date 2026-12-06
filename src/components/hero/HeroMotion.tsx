@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 
 /**
  * Caméra de la scène : parallaxe au pointeur (desktop, trois plans),
@@ -64,17 +64,4 @@ export function HeroMotion({ targetId }: { targetId: string }) {
     };
   }, [targetId]);
   return null;
-}
-
-/** Heure locale de l'atelier, mise à jour en continu (donnée réelle, pas décorative). */
-export function LocalClock() {
-  const [time, setTime] = useState<string | null>(null);
-  useEffect(() => {
-    const fmt = new Intl.DateTimeFormat("fr-FR", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris" });
-    const update = () => setTime(fmt.format(new Date()));
-    update();
-    const id = window.setInterval(update, 15_000);
-    return () => window.clearInterval(id);
-  }, []);
-  return <b suppressHydrationWarning>{time ?? "—:—"}</b>;
 }

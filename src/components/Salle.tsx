@@ -1,17 +1,20 @@
-/** En-tête de salle : numéro romain gravé, titre éditorial, introduction. */
-export function SalleHead({ num, label, title, intro, id }: { num: string; label: string; title: React.ReactNode; intro?: React.ReactNode; id: string }) {
+/**
+ * Ouverture de salle : le numéro romain du sommaire, gravé à hauteur du
+ * titre (un identifiant, pas une accroche), puis le titre et l'introduction.
+ */
+export function SalleHead({ num, title, intro, id }: { num: string; title: React.ReactNode; intro?: React.ReactNode; id: string }) {
   return (
     <div className="salle-head">
-      <div className="stack">
-        <p className="eyebrow salle-num" data-reveal>
-          {num} — {label}
-        </p>
-        <h2 id={id} className="display salle-title" data-reveal style={{ ["--d" as string]: "120ms" }}>
+      <div className="salle-title-row" data-reveal>
+        <span className="salle-numeral" aria-hidden="true">
+          {num}
+        </span>
+        <h2 id={id} className="display salle-title">
           {title}
         </h2>
       </div>
       {intro ? (
-        <div className="lead" data-reveal style={{ ["--d" as string]: "240ms" }}>
+        <div className="lead" data-reveal style={{ ["--d" as string]: "160ms" }}>
           {intro}
         </div>
       ) : null}

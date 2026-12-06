@@ -17,7 +17,7 @@ export const site = {
     inbox: "martin.bourasseau4@gmail.com",
   },
   legal: {
-    publisher: "Martin Bourasseau — Groupe BOURASSEAU",
+    publisher: "Martin Bourasseau, Groupe BOURASSEAU",
     status: null as string | null,
     siret: null as string | null,
     address: null as string | null,
@@ -39,7 +39,7 @@ export const sections: { id: SectionId; num: string; title: string; hint: string
 
 export const automation = {
   title: "Automatisation & ingénierie numérique",
-  lead: "Nous identifions les tâches qui vous coûtent du temps, puis nous construisons les systèmes qui les prennent en charge — de façon fiable, lisible et adaptée à vos outils.",
+  lead: "Nous identifions les tâches qui vous coûtent du temps, puis nous construisons les systèmes qui les prennent en charge, de façon fiable, lisible et adaptée à vos outils.",
   items: [
     { t: "Automatisation des tâches répétitives", d: "Saisies, copier-coller, relances, exports : ce qui se répète s’automatise." },
     { t: "Création de workflows", d: "Des enchaînements d’étapes clairs, déclenchés au bon moment." },
@@ -68,10 +68,10 @@ export const complementary = [
 ];
 
 export const method = [
-  { num: "01", title: "Comprendre", text: "Nous analysons vos besoins, vos outils et vos processus actuels pour repérer ce qui mérite d’être simplifié." },
-  { num: "02", title: "Concevoir", text: "Nous définissons une solution adaptée : étapes, outils connectés, règles, et ce que chacun verra au quotidien." },
-  { num: "03", title: "Développer", text: "Nous construisons et intégrons les outils, puis nous les testons sur des cas réels avant la mise en service." },
-  { num: "04", title: "Optimiser", text: "Nous accompagnons la prise en main, ajustons selon l’usage et faisons évoluer le système avec vous." },
+  { num: "01", title: "Comprendre", text: "Analyser vos besoins et vos processus." },
+  { num: "02", title: "Concevoir", text: "Définir une solution adaptée." },
+  { num: "03", title: "Développer", text: "Construire et intégrer les outils." },
+  { num: "04", title: "Optimiser", text: "Accompagner, ajuster et améliorer." },
 ];
 
 export type Project = {
@@ -96,14 +96,14 @@ export const projects: Project[] = [
     context: "Le groupe réunit plusieurs activités numériques, chacune portée par une figure mythologique.",
     need: "Un portail central capable de présenter l’ensemble et de renvoyer vers chaque pôle sans brouiller les spécialités.",
     work: "Conception et développement du portail, de sa direction artistique, des parcours vers les sites spécialisés et du formulaire de qualification.",
-    deliverable: "Site de production — groupebourasseau.com",
+    deliverable: "Site de production : groupebourasseau.com",
     url: "https://www.groupebourasseau.com",
     shots: { desktop: "/realisations/groupe-desktop.webp", tablet: "/realisations/groupe-tablet.webp", mobile: "/realisations/groupe-mobile.webp" },
   },
   {
     id: "athena",
     title: "Athéna",
-    kind: "Site — agents IA",
+    kind: "Site, agents IA",
     context: "Le pôle du groupe consacré à la conception d’agents IA sur mesure.",
     need: "Expliquer clairement ce qu’est un agent IA et donner envie de décrire un projet.",
     work: "Direction artistique propre, scénarios illustratifs étiquetés comme tels, parcours de contact qualifié.",
@@ -114,7 +114,7 @@ export const projects: Project[] = [
   {
     id: "apollon",
     title: "Apollon",
-    kind: "Site — création web",
+    kind: "Site, création web",
     context: "Le pôle du groupe dédié aux sites web et aux expériences numériques.",
     need: "Une vitrine immersive qui démontre par l’exemple le savoir-faire en création web.",
     work: "Expérience scénarisée en scènes successives, sommaire encadré, animations au défilement, maquettes sur trois écrans.",
@@ -125,7 +125,7 @@ export const projects: Project[] = [
   {
     id: "hermes",
     title: "Hermès",
-    kind: "Site — SEO & GEO",
+    kind: "Site, SEO et GEO",
     context: "Le pôle du groupe consacré au référencement naturel et à la visibilité dans les réponses des IA.",
     need: "Présenter le SEO et le GEO de façon accessible, avec une identité distincte des autres pôles.",
     work: "Direction artistique crème et bleu nuit, mise en scène au défilement, structure pensée pour le référencement.",

@@ -1,8 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "@fontsource/marcellus/400.css";
 import "@fontsource-variable/manrope/index.css";
-import "@fontsource/ibm-plex-mono/400.css";
-import "@fontsource/ibm-plex-mono/500.css";
 import "./globals.css";
 import { site } from "@/content/site";
 import { indexable, siteUrl } from "@/lib/env";
@@ -10,11 +8,11 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { RevealRoot } from "@/components/RevealRoot";
 
-const title = "Héphaïstos — Automatisation, workflows et outils numériques sur mesure";
+const title = "Héphaïstos | Automatisation, workflows et outils numériques sur mesure";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: { default: title, template: "%s — Héphaïstos" },
+  title: { default: title, template: "%s | Héphaïstos" },
   description: site.description,
   applicationName: "Héphaïstos",
   authors: [{ name: "Groupe BOURASSEAU", url: site.groupUrl }],
@@ -23,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "fr_FR",
-    siteName: "Héphaïstos — Groupe BOURASSEAU",
+    siteName: "Héphaïstos, Groupe BOURASSEAU",
     title,
     description: site.description,
     url: "/",

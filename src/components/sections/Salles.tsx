@@ -21,7 +21,6 @@ export function Realisations() {
         <SalleHead
           id="realisations-t"
           num="IV"
-          label="Nos réalisations"
           title={<>Des projets réellement menés.</>}
           intro={<p style={{ margin: 0 }}>Les captures proviennent des sites en ligne. Aucun témoignage ni résultat n&apos;est inventé : seulement le besoin, l&apos;intervention et le livrable.</p>}
         />
@@ -43,7 +42,6 @@ export function Methode() {
         <SalleHead
           id="methode-t"
           num="V"
-          label="Notre méthode"
           title={<>Une démarche structurée, de l&apos;analyse à l&apos;amélioration continue.</>}
           intro={<p style={{ margin: 0 }}>Chaque projet suit les mêmes quatre étapes. Vous savez toujours où nous en sommes et ce qui vient ensuite.</p>}
         />
@@ -76,7 +74,6 @@ export function Ecosysteme() {
         <SalleHead
           id="ecosysteme-t"
           num="VI"
-          label="L’écosystème"
           title={<>Un pôle du Groupe BOURASSEAU.</>}
           intro={<p style={{ margin: 0 }}>Chaque activité du groupe porte le nom d&apos;une figure grecque et garde sa spécialité. Ensemble, elles couvrent tout le parcours numérique d&apos;une entreprise.</p>}
         />
@@ -87,7 +84,7 @@ export function Ecosysteme() {
                 <span className="role">{e.role}</span>
                 <h3 className="eco-name">{e.name}</h3>
                 <p>{e.text}</p>
-                <span className="go">● Vous êtes ici</span>
+                <span className="go">Vous êtes ici</span>
               </li>
             ) : (
               <li key={e.name} style={{ display: "contents" }}>
@@ -96,7 +93,7 @@ export function Ecosysteme() {
                   <h3 className="eco-name">{e.name}</h3>
                   <p>{e.text}</p>
                   <span className="go">
-                    {e.label} <span aria-hidden="true">↗</span>
+                    {e.label}
                     <span className="sr-only"> (nouvel onglet)</span>
                   </span>
                 </a>
@@ -114,12 +111,14 @@ export function Contact() {
     <section id="contact" className="salle" aria-labelledby="contact-t">
       <div className="wrap contact-grid">
         <div className="contact-aside">
-          <p className="eyebrow salle-num" data-reveal>
-            VII — Contact
-          </p>
-          <h2 id="contact-t" className="display salle-title" data-reveal style={{ ["--d" as string]: "120ms" }}>
-            Présentez-nous votre projet.
-          </h2>
+          <div className="salle-title-row" data-reveal>
+            <span className="salle-numeral" aria-hidden="true">
+              VII
+            </span>
+            <h2 id="contact-t" className="display salle-title">
+              Présentez-nous votre projet.
+            </h2>
+          </div>
           <p className="lead" data-reveal style={{ ["--d" as string]: "240ms" }}>
             Décrivez ce qui vous prend du temps ou ce que vous aimeriez construire. Quelques lignes suffisent pour commencer.
           </p>
