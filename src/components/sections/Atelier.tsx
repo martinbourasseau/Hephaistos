@@ -8,7 +8,7 @@ export function Atelier() {
         <SalleHead
           id="atelier-t"
           num="III"
-          title={<>Une demande entrante, suivie de bout en bout, sans ressaisie.</>}
+          title={<>Une demande, suivie sans ressaisie.</>}
           intro={
             <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
               <p style={{ margin: 0 }}>

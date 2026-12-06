@@ -10,7 +10,7 @@ export function Expertises() {
           id="expertises-t"
           num="II"
           title={<>L&apos;automatisation au cœur de la forge.</>}
-          intro={<p style={{ margin: 0 }}>Notre activité principale : concevoir les systèmes qui allègent votre quotidien. La vidéo et le design graphique viennent compléter cette offre.</p>}
+          intro={<p style={{ margin: 0 }}>Notre métier principal, complété par la vidéo et le design.</p>}
         />
         <CardLight className="exp-grid">
           <article className="card card-main" data-reveal aria-labelledby="exp-auto">
@@ -46,7 +46,6 @@ export function Expertises() {
               <h3 id={`exp-${c.num}`} className="card-title">
                 {c.title}
               </h3>
-              <p style={{ margin: 0, color: "var(--texte-3)", fontSize: 15, lineHeight: 1.6 }}>{c.lead}</p>
               <ul className="plain-list">
                 {c.items.map((x) => (
                   <li key={x}>{x}</li>

@@ -22,7 +22,7 @@ export function Realisations() {
           id="realisations-t"
           num="IV"
           title={<>Des projets réellement menés.</>}
-          intro={<p style={{ margin: 0 }}>Les captures proviennent des sites en ligne. Aucun témoignage ni résultat n&apos;est inventé : seulement le besoin, l&apos;intervention et le livrable.</p>}
+          intro={<p style={{ margin: 0 }}>Les captures proviennent des sites en ligne.</p>}
         />
         <div data-reveal style={{ ["--d" as string]: "160ms" }}>
           <RealisationsTabs />
@@ -42,8 +42,8 @@ export function Methode() {
         <SalleHead
           id="methode-t"
           num="V"
-          title={<>Une démarche structurée, de l&apos;analyse à l&apos;amélioration continue.</>}
-          intro={<p style={{ margin: 0 }}>Chaque projet suit les mêmes quatre étapes. Vous savez toujours où nous en sommes et ce qui vient ensuite.</p>}
+          title={<>Une démarche en quatre temps.</>}
+          intro={<p style={{ margin: 0 }}>Vous savez toujours où en est votre projet.</p>}
         />
         <ol className="method">
           <svg className="method-line" data-draw viewBox="0 0 1000 2" preserveAspectRatio="none" aria-hidden="true">
@@ -75,24 +75,22 @@ export function Ecosysteme() {
           id="ecosysteme-t"
           num="VI"
           title={<>Un pôle du Groupe BOURASSEAU.</>}
-          intro={<p style={{ margin: 0 }}>Chaque activité du groupe porte le nom d&apos;une figure grecque et garde sa spécialité. Ensemble, elles couvrent tout le parcours numérique d&apos;une entreprise.</p>}
+          intro={<p style={{ margin: 0 }}>Chaque pôle garde sa spécialité ; ensemble, ils couvrent tout le parcours numérique.</p>}
         />
         <ul className="eco" style={{ listStyle: "none", margin: 0, padding: 0 }} data-reveal>
           {ecosystem.map((e) =>
             e.current ? (
               <li key={e.name} className="eco-item eco-current" aria-current="page">
-                <span className="role">{e.role}</span>
                 <h3 className="eco-name">{e.name}</h3>
-                <p>{e.text}</p>
+                <span className="role">{e.role}</span>
                 <span className="go">Vous êtes ici</span>
               </li>
             ) : (
               <li key={e.name} style={{ display: "contents" }}>
                 <a className="eco-item" href={e.url} target="_blank" rel="noopener">
-                  <span className="role">{e.role}</span>
                   <h3 className="eco-name">{e.name}</h3>
-                  <p>{e.text}</p>
-                  <span className="go">
+                  <span className="role">{e.role}</span>
+                    <span className="go">
                     {e.label}
                     <span className="sr-only"> (nouvel onglet)</span>
                   </span>

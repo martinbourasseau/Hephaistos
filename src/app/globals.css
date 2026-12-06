@@ -1,6 +1,6 @@
 /* Hallmark · checked: 2026-12-06 · genre: atmospheric (inferred)
  * fixed: 10a, 18, 19, 26b, 29, 34, 38iii, 39a, 40, 47a, 48, 54, 58, 63, 64, 66, 67, 75, 81
- * nav: edge-aligned, the wordmark, five links and the sommaire plate · footer: the wordmark and the promise over three short link columns, no social row
+ * nav: edge-aligned, the wordmark, five links and the sommaire plate · footer: a mast, the wordmark large over three rows of real links, no social row
  * built: the project · redesign: polish · v2.0.0 */
 /* Hallmark · waive 47b · three device frames, each holding a real capture of a group site · the devices show the réalisations on desktop, tablet and mobile, as the Héphaïstos brief asks */
 /* Hallmark · waive 81 · the two washes are the fixed bloom of the forge and the stone of its arch, no slot · la forge du hero est une architecture, pas une image manquante */
@@ -2065,7 +2065,7 @@ a.eco-item:active {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  min-height: 300px;
+  min-height: 220px;
   padding: 28px 24px;
   transition: background-color 0.4s;
 }
@@ -2079,7 +2079,6 @@ a.eco-item:hover {
   font-family: var(--f-texte);
   font-size: 13px;
   color: var(--texte-3);
-  min-height: 4.8em;
 }
 .eco-name {
   margin: 0;
@@ -2412,16 +2411,11 @@ fieldset.field {
   padding-block: 56px 32px;
   background: var(--charbon-2);
 }
-.footer-grid {
-  display: grid;
-  grid-template-columns: 1.4fr repeat(3, minmax(0, 1fr));
-  gap: 32px;
-}
 .footer h2 {
-  margin: 0 0 16px;
+  margin: 0;
   font-family: var(--f-texte);
   font-weight: 500;
-  font-size: 13px;
+  font-size: 14px;
   color: var(--bronze-clair);
 }
 .footer ul {
@@ -2431,14 +2425,61 @@ fieldset.field {
 }
 .footer li a {
   display: inline-flex;
-  min-height: 34px;
+  min-height: 44px;
   align-items: center;
-  font-size: 14px;
+  font-size: 15px;
   color: var(--texte-2);
   transition: color 0.3s;
 }
 .footer li a:hover {
   color: var(--bronze-pale);
+}
+.mast {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px 48px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--pierre-3);
+}
+.mast-word {
+  margin: 0;
+  font-family: var(--f-titre);
+  font-size: clamp(56px, 9vw, 132px);
+  line-height: 0.95;
+  letter-spacing: -0.01em;
+  color: var(--texte);
+  overflow-wrap: break-word;
+  min-width: 0;
+}
+.mast-line {
+  margin: 0;
+  max-width: 320px;
+  font-family: var(--f-titre);
+  font-size: 20px;
+  line-height: 1.4;
+  color: var(--texte-2);
+}
+.foot-rows {
+  display: flex;
+  flex-direction: column;
+}
+.foot-row {
+  display: grid;
+  grid-template-columns: minmax(0, 200px) minmax(0, 1fr);
+  align-items: baseline;
+  gap: 8px 24px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--pierre-2);
+}
+.foot-row:last-child {
+  border-bottom: 0;
+}
+.foot-row ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 28px;
 }
 .footer-base {
   display: flex;
@@ -2452,20 +2493,9 @@ fieldset.field {
   font-size: 13px;
   color: var(--texte-3);
 }
-@media (max-width: 860px) {
-  .footer-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .footer-grid > :first-child {
-    grid-column: span 2;
-  }
-}
-@media (max-width: 420px) {
-  .footer-grid {
-    grid-template-columns: 1fr;
-  }
-  .footer-grid > :first-child {
-    grid-column: auto;
+@media (max-width: 640px) {
+  .foot-row {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 

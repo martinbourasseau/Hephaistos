@@ -39,7 +39,7 @@ export const sections: { id: SectionId; num: string; title: string; hint: string
 
 export const automation = {
   title: "Automatisation & ingénierie numérique",
-  lead: "Nous identifions les tâches qui vous coûtent du temps, puis nous construisons les systèmes qui les prennent en charge, de façon fiable, lisible et adaptée à vos outils.",
+  lead: "Nous repérons ce qui vous coûte du temps, puis nous construisons les systèmes qui s’en chargent.",
   items: [
     { t: "Automatisation des tâches répétitives", d: "Saisies, copier-coller, relances, exports : ce qui se répète s’automatise." },
     { t: "Création de workflows", d: "Des enchaînements d’étapes clairs, déclenchés au bon moment." },
